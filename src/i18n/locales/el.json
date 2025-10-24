@@ -1,0 +1,138 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Ακύρωση",
+    "yes": "Ναι",
+    "no": "Όχι",
+    "loading": "Φόρτωση...",
+    "error": "Σφάλμα",
+    "success": "Επιτυχία",
+    "save": "Αποθήκευση",
+    "delete": "Διαγραφή",
+    "edit": "Επεξεργασία",
+    "add": "Προσθήκη",
+    "remove": "Αφαίρεση",
+    "back": "Πίσω",
+    "next": "Επόμενο",
+    "close": "Κλείσιμο"
+  },
+  "auth": {
+    "signIn": "Συνδεθείτε στο λογαριασμό σας",
+    "signUp": "Εγγραφή",
+    "signOut": "Έξοδος",
+    "login": "Σύνδεση",
+    "register": "Εγγραφή",
+    "email": "Email",
+    "password": "Κωδικός",
+    "confirmPassword": "Επιβεβαίωση Κωδικού",
+    "forgotPassword": "Ξεχάσατε τον κωδικό;",
+    "dontHaveAccount": "Δεν έχετε λογαριασμό; Εγγραφή",
+    "haveAccount": "Έχετε ήδη λογαριασμό; Είσοδος",
+    "displayName": "Εμφανιζόμενο Όνομα",
+    "createAccount": "Δημιουργήστε το λογαριασμό σας",
+    "passwordMismatch": "Οι κωδικοί δεν ταιριάζουν",
+    "passwordTooShort": "Ο κωδικός πρέπει να έχει τουλάχιστον 6 χαρακτήρες",
+    "signupFailed": "Αποτυχία Εγγραφής"
+  },
+  "app": {
+    "name": "WalkWithMe"
+  },
+  "home": {
+    "title": "Αρχική",
+    "welcomeBack": "Καλώς ήρθατε πίσω,",
+    "readyForWalk": "Έτοιμοι για την επόμενη βόλτα σας;",
+    "startWalk": "Έναρξη Πεζοπορίας",
+    "manageProtectors": "Διαχείριση Προστατών",
+    "viewAlerts": "Προβολή Ειδοποιήσεων"
+  },
+  "walkStart": {
+    "title": "Πεζοπορία",
+    "subtitle": "Ενημερώστε τις αξιόπιστες επαφές σας ότι περπατάτε",
+    "howLongWalking": "Πόσο καιρό θα περπατάτε;",
+    "whoNotified": "Ποιος πρέπει να ενημερωθεί;",
+    "noProtectorsYet": "Δεν έχουν προστεθεί προστάτες ακόμα",
+    "addTrustedContacts": "Προσθέστε αξιόπιστες επαφές στην καρτέλα Προστάτες για να τους ενημερώσετε για τις βόλτες σας",
+    "manageProtectors": "Διαχείριση Προστατών",
+    "emergency": "ΕΚΤΑΚΤΗ ΑΝΑΓΚΗ",
+    "startWalk": "Έναρξη Πεζοπορίας",
+    "minutes": "{{count}} λεπτά",
+    "15min": "15 λεπτά",
+    "30min": "30 λεπτά",
+    "60min": "60 λεπτά"
+  },
+  "activeWalk": {
+    "title": "Ενεργή Πεζοπορία",
+    "endWalk": "Τέλος Πεζοπορίας",
+    "trackingActive": "Ενεργή παρακολούθηση",
+    "trackingPaused": "Παρακολούθηση σε παύση",
+    "pointsRecorded": "{{count}} σημεία καταγεγραμμένα",
+    "emergency": "ΕΚΤΑΚΤΗ ΑΝΑΓΚΗ",
+    "loadingWalkSession": "Φόρτωση συνεδρίας πεζοπορίας...",
+    "walkSessionNotFound": "Η συνεδρία πεζοπορίας δεν βρέθηκε",
+    "failedToLoadSession": "Αποτυχία φόρτωσης συνεδρίας πεζοπορίας",
+    "locationPermissionRequired": "Απαιτείται άδεια τοποθεσίας για παρακολούθηση πεζοπορίας",
+    "failedToStartTracking": "Αποτυχία έναρξης παρακολούθησης τοποθεσίας",
+    "youAreHere": "Είστε εδώ",
+    "currentLocation": "Τρέχουσα τοποθεσία"
+  },
+  "emergency": {
+    "emergencyAlert": "Ειδοποίηση Έκτακτης Ανάγκης",
+    "sendEmergencyAlert": "Αυτό θα στείλει ειδοποίηση έκτακτης ανάγκης στις αξιόπιστες επαφές σας με την τρέχουσα τοποθεσία σας.",
+    "sendAlert": "Αποστολή Ειδοποίησης",
+    "alertSent": "Ειδοποίηση Απεστάλη",
+    "emergencyAlertSent": "Η ειδοποίηση έκτακτης ανάγκης έχει σταλεί στις επαφές σας",
+    "failedToSendAlert": "Αποτυχία αποστολής ειδοποίησης έκτακτης ανάγκης",
+    "panicButtonActivated": "Ενεργοποιήθηκε το κουμπί πανικού έκτακτης ανάγκης"
+  },
+  "walkEnd": {
+    "endWalk": "Τέλος Πεζοπορίας",
+    "endWalkConfirm": "Είστε σίγουροι ότι θέλετε να τερματίσετε αυτή τη συνεδρία πεζοπορίας;",
+    "failedToEndWalk": "Αποτυχία τερματισμού συνεδρίας πεζοπορίας"
+  },
+  "protectors": {
+    "title": "Προστάτες",
+    "addProtector": "Προσθήκη Προστάτη",
+    "name": "Όνομα",
+    "email": "Email",
+    "phone": "Τηλέφωνο",
+    "relationship": "Σχέση",
+    "emergencyContact": "Επαφή Έκτακτης Ανάγκης",
+    "permissions": "Άδειες",
+    "canViewLocation": "Μπορεί να δει τοποθεσία",
+    "canReceiveAlerts": "Μπορεί να λαμβάνει ειδοποιήσεις",
+    "canAccessWalkHistory": "Μπορεί να έχει πρόσβαση στο ιστορικό πεζοποριών",
+    "addProtectorSuccess": "Ο προστάτης προστέθηκε επιτυχώς",
+    "addProtectorFailed": "Αποτυχία προσθήκης προστάτη",
+    "removeProtectorConfirm": "Αφαίρεση του {{name}} ως αξιόπιστη επαφή;",
+    "removeProtector": "Αφαίρεση Προστάτη",
+    "protectorRemoved": "Ο προστάτης αφαιρέθηκε επιτυχώς",
+    "emailAlreadyExists": "Αυτό το email έχει ήδη προστεθεί ως προστάτης",
+    "fillRequiredFields": "Παρακαλώ συμπληρώστε τουλάχιστον όνομα και email"
+  },
+  "alerts": {
+    "title": "Ειδοποιήσεις",
+    "noAlerts": "Δεν υπάρχουν ειδοποιήσεις ακόμα",
+    "alertReceived": "Λήφθηκε ειδοποίηση",
+    "viewDetails": "Προβολή Λεπτομερειών",
+    "markAsRead": "Σήμανση ως Αναγνωσμένο",
+    "deleteAlert": "Διαγραφή Ειδοποίησης"
+  },
+  "permissions": {
+    "locationPermission": "Άδεια Τοποθεσίας",
+    "permissionDenied": "Άδεια Απορρίφθηκε",
+    "permissionRequired": "Απαιτείται Άδεια",
+    "locationPermissionRequired": "Απαιτείται άδεια τοποθεσίας για να ξεκινήσει μια βόλτα"
+  },
+  "errors": {
+    "genericError": "Κάτι πήγε στραβά",
+    "networkError": "Σφάλμα δικτύου",
+    "pleaseTryAgain": "Παρακαλώ δοκιμάστε ξανά",
+    "fillAllFields": "Παρακαλώ συμπληρώστε όλα τα πεδία",
+    "invalidCredentials": "Μη έγκυρα διαπιστευτήρια",
+    "checkCredentials": "Παρακαλώ ελέγξτε τα διαπιστευτήριά σας",
+    "profileLoadError": "Παρακαλώ περιμένετε να φορτώσει το προφίλ σας",
+    "failedToStartWalk": "Αποτυχία έναρξης πεζοπορίας",
+    "sessionNotFound": "Η συνεδρία δεν βρέθηκε",
+    "locationPermissionDenied": "Απαιτείται άδεια τοποθεσίας"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Отмена",
+    "yes": "Да",
+    "no": "Нет",
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "add": "Добавить",
+    "remove": "Удалить",
+    "back": "Назад",
+    "next": "Далее",
+    "close": "Закрыть"
+  },
+  "auth": {
+    "signIn": "Войти в ваш аккаунт",
+    "signUp": "Регистрация",
+    "signOut": "Выйти",
+    "login": "Вход",
+    "register": "Регистрация",
+    "email": "Email",
+    "password": "Пароль",
+    "confirmPassword": "Подтвердить пароль",
+    "forgotPassword": "Забыли пароль?",
+    "dontHaveAccount": "Нет аккаунта? Зарегистрироваться",
+    "haveAccount": "Уже есть аккаунт? Войти",
+    "displayName": "Отображаемое имя",
+    "createAccount": "Создайте ваш аккаунт",
+    "passwordMismatch": "Пароли не совпадают",
+    "passwordTooShort": "Пароль должен содержать не менее 6 символов",
+    "signupFailed": "Ошибка регистрации"
+  },
+  "app": {
+    "name": "WalkWithMe"
+  },
+  "home": {
+    "title": "Главная",
+    "welcomeBack": "С возвращением,",
+    "readyForWalk": "Готовы к следующей прогулке?",
+    "startWalk": "Начать прогулку",
+    "manageProtectors": "Управление опекунами",
+    "viewAlerts": "Просмотр уведомлений"
+  },
+  "walkStart": {
+    "title": "Прогулка",
+    "subtitle": "Дайте знать вашим доверенным контактам, что вы гуляете",
+    "howLongWalking": "Как долго вы будете гулять?",
+    "whoNotified": "Кто должен быть уведомлен?",
+    "noProtectorsYet": "Опекуны еще не добавлены",
+    "addTrustedContacts": "Добавьте доверенные контакты во вкладке Опекуны, чтобы уведомлять их о ваших прогулках",
+    "manageProtectors": "Управление опекунами",
+    "emergency": "ЧРЕЗВЫЧАЙНАЯ СИТУАЦИЯ",
+    "startWalk": "Начать прогулку",
+    "minutes": "{{count}} мин",
+    "15min": "15 мин",
+    "30min": "30 мин",
+    "60min": "60 мин"
+  },
+  "activeWalk": {
+    "title": "Активная прогулка",
+    "endWalk": "Завершить прогулку",
+    "trackingActive": "Отслеживание активно",
+    "trackingPaused": "Отслеживание приостановлено",
+    "pointsRecorded": "{{count}} точек записано",
+    "emergency": "ЧРЕЗВЫЧАЙНАЯ СИТУАЦИЯ",
+    "loadingWalkSession": "Загрузка сеанса прогулки...",
+    "walkSessionNotFound": "Сеанс прогулки не найден",
+    "failedToLoadSession": "Не удалось загрузить сеанс прогулки",
+    "locationPermissionRequired": "Требуется разрешение на определение местоположения для отслеживания прогулки",
+    "failedToStartTracking": "Не удалось запустить отслеживание местоположения",
+    "youAreHere": "Вы здесь",
+    "currentLocation": "Текущее местоположение"
+  },
+  "emergency": {
+    "emergencyAlert": "Уведомление о чрезвычайной ситуации",
+    "sendEmergencyAlert": "Это отправит уведомление о чрезвычайной ситуации вашим доверенным контактам с вашим текущим местоположением.",
+    "sendAlert": "Отправить уведомление",
+    "alertSent": "Уведомление отправлено",
+    "emergencyAlertSent": "Уведомление о чрезвычайной ситуации отправлено вашим контактам",
+    "failedToSendAlert": "Не удалось отправить уведомление о чрезвычайной ситуации",
+    "panicButtonActivated": "Активирована кнопка паники чрезвычайной ситуации"
+  },
+  "walkEnd": {
+    "endWalk": "Завершить прогулку",
+    "endWalkConfirm": "Вы уверены, что хотите завершить этот сеанс прогулки?",
+    "failedToEndWalk": "Не удалось завершить сеанс прогулки"
+  },
+  "protectors": {
+    "title": "Опекуны",
+    "addProtector": "Добавить опекуна",
+    "name": "Имя",
+    "email": "Email",
+    "phone": "Телефон",
+    "relationship": "Отношения",
+    "emergencyContact": "Контакт для чрезвычайных ситуаций",
+    "permissions": "Разрешения",
+    "canViewLocation": "Может видеть местоположение",
+    "canReceiveAlerts": "Может получать уведомления",
+    "canAccessWalkHistory": "Может получить доступ к истории прогулок",
+    "addProtectorSuccess": "Опекун успешно добавлен",
+    "addProtectorFailed": "Не удалось добавить опекуна",
+    "removeProtectorConfirm": "Удалить {{name}} как доверенный контакт?",
+    "removeProtector": "Удалить опекуна",
+    "protectorRemoved": "Опекун успешно удален",
+    "emailAlreadyExists": "Этот email уже добавлен как опекун",
+    "fillRequiredFields": "Пожалуйста, заполните хотя бы имя и email"
+  },
+  "alerts": {
+    "title": "Уведомления",
+    "noAlerts": "Уведомлений пока нет",
+    "alertReceived": "Получено уведомление",
+    "viewDetails": "Посмотреть детали",
+    "markAsRead": "Отметить как прочитанное",
+    "deleteAlert": "Удалить уведомление"
+  },
+  "permissions": {
+    "locationPermission": "Разрешение на местоположение",
+    "permissionDenied": "Разрешение отклонено",
+    "permissionRequired": "Требуется разрешение",
+    "locationPermissionRequired": "Требуется разрешение на местоположение для начала прогулки"
+  },
+  "errors": {
+    "genericError": "Что-то пошло не так",
+    "networkError": "Ошибка сети",
+    "pleaseTryAgain": "Пожалуйста, попробуйте еще раз",
+    "fillAllFields": "Пожалуйста, заполните все поля",
+    "invalidCredentials": "Неверные учетные данные",
+    "checkCredentials": "Пожалуйста, проверьте ваши учетные данные",
+    "profileLoadError": "Пожалуйста, подождите загрузки вашего профиля",
+    "failedToStartWalk": "Не удалось начать прогулку",
+    "sessionNotFound": "Сеанс не найден",
+    "locationPermissionDenied": "Требуется разрешение на местоположение"
+  }
+}

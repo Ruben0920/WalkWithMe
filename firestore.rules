@@ -1,0 +1,112 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // --- Helper functions ---
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if current user is a walking partner for a session
+    function isWalkingPartner(sessionId) {
+      return exists(/databases/$(database)/documents/walkSessions/$(sessionId)) &&
+             get(/databases/$(database)/documents/walkSessions/$(sessionId)).data.walkingPartnerId == request.auth.uid;
+    }
+
+    // Check if current user is in the protectorUids array (can view location)
+    function isProtector(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId)) &&
+             request.auth.uid in get(/databases/$(database)/documents/users/$(userId)).data.protectorUids;
+    }
+
+    // Check if current user is in the emergencyProtectorUids array (can receive alerts)
+    function isEmergencyProtector(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId)) &&
+             request.auth.uid in get(/databases/$(database)/documents/users/$(userId)).data.emergencyProtectorUids;
+    }
+
+    // Check if session is active (for location sharing permissions)
+    function isSessionActive(session) {
+      return session.status == 'active';
+    }
+
+    // --- /users/{userId} ---
+    match /users/{userId} {
+
+      // READ: Only the owner can read their profile
+      allow get, list: if isAuthenticated() && isOwner(userId);
+
+      // CREATE: User creates their own profile during signup
+      allow create: if isAuthenticated() && isOwner(request.resource.data.uid);
+
+      // UPDATE: Owner can update, but protect critical fields
+      allow update: if isAuthenticated()
+                    && isOwner(userId)
+                    && request.resource.data.uid == resource.data.uid
+                    && request.resource.data.createdAt == resource.data.createdAt;
+
+      // DELETE: Blocked (retention policy handles cleanup)
+      allow delete: if false;
+    }
+
+    // --- /walkSessions/{sessionId} ---
+    match /walkSessions/{sessionId} {
+
+      // READ: Owner, walking partner, or protector (for active sessions only)
+      allow get, list: if isAuthenticated() && (
+        isOwner(resource.data.userId) ||
+        (resource.data.walkingPartnerId != null &&
+         resource.data.walkingPartnerId == request.auth.uid) ||
+        (isProtector(resource.data.userId) && isSessionActive(resource.data))
+      );
+
+      // CREATE: Only the session owner can create
+      allow create: if isAuthenticated() && isOwner(request.resource.data.userId);
+
+      // UPDATE: Owner or walking partner can update (for ending sessions, location updates)
+      allow update: if isAuthenticated()
+                    && (
+                      isOwner(resource.data.userId) ||
+                      (resource.data.walkingPartnerId != null &&
+                       resource.data.walkingPartnerId == request.auth.uid)
+                    )
+                    // Protect immutable fields
+                    && request.resource.data.userId == resource.data.userId
+                    && request.resource.data.startTime == resource.data.startTime;
+
+      // DELETE: Blocked (retention policy handles cleanup)
+      allow delete: if false;
+    }
+
+    // --- /alerts/{alertId} ---
+    match /alerts/{alertId} {
+
+      // READ: Owner, emergency protector, or walking partner of the related session
+      allow get, list: if isAuthenticated() && (
+        isOwner(resource.data.userId) ||
+        isEmergencyProtector(resource.data.userId) ||
+        isWalkingPartner(resource.data.sessionId)
+      );
+
+      // CREATE: User creates their own alerts (manual trigger, missed check-in)
+      allow create: if isAuthenticated()
+                    && isOwner(request.resource.data.userId)
+                    && exists(/databases/$(database)/documents/walkSessions/$(request.resource.data.sessionId));
+
+      // UPDATE: Owner, emergency protector, or walking partner can update alert status
+      allow update: if isAuthenticated() && (
+        isOwner(resource.data.userId) ||
+        isEmergencyProtector(resource.data.userId) ||
+        isWalkingPartner(resource.data.sessionId)
+      );
+
+      // DELETE: Blocked (retention policy handles cleanup)
+      allow delete: if false;
+    }
+  }
+}
